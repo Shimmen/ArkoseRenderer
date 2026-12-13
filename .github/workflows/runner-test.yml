@@ -1,0 +1,10 @@
+name: Test runner
+on:
+  workflow_dispatch:
+  push:
+    branches: [selfhosted-runner]
+jobs:
+  test:
+    runs-on: [self-hosted, linux]
+    steps:
+      - run: uname -a && nvidia-smi && docker --version
