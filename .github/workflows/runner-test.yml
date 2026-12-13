@@ -1,5 +1,8 @@
 name: Test runner
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [selfhosted-runner]
 jobs:
   test:
     runs-on: [self-hosted, linux]
